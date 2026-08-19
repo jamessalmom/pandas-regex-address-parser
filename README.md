@@ -1,4 +1,4 @@
-# Divisão de endereço (Abril)
+# Divisão de endereço
 
 Método pandas + regex para dividir um campo de endereço em colunas
 separadas, tratando múltiplos delimitadores (vírgula, hífen, barra)
